@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body{
+    background-color: aqua;
+}
+
+header{
+    text-align: center;
+    padding: 30px;
+}
+
+
+
+main{
+    background-color: white;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 11px 11px 20px 0px rgba(0, 0, 0, 0.354);;
+  
+}
+
+section h1{
+    text-align: center;
+    margin: 20px;
+}
+
+
+
+section form{
+    display: flex;
+    flex-direction: column;
+}
+
+section label{
+    text-align: center;
+}
+
+section input{
+    margin: 15px auto;
+    
+    padding: 4px;
+}
+
+section button{
+    width: 20%;
+    margin: 15px auto;
+}
+
+table {
+  border-collapse: collapse;
+  width: 50%;
+  display: none;
+  margin: 20px auto;
+}
+
+section p{
+    text-align: center;
+    margin: 10px;
+    font-weight: bold;
+    font-size: large;
+}
+
+th{
+    background-color: rgba(0, 255, 255, 0.685);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+

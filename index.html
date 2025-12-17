@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculo de IMC</title>
+</head>
+<body>
+    <header>
+        <h1>Bem vindo a Calculadora de IMC</h1>
+    </header>
+    <main>
+        <section>
+            <h1>Calcule seu IMC</h1>
+            <form>
+                <label for="altura">Coloque sua Altura em Metros aqui</label>
+                <input type="text" name="altura" id="altura" placeholder="Ex: 1.80">
+
+                <label for="peso">Coloque o seu Peso em Kilos</label>
+                <input type="text" name="peso" id="peso" placeholder="Ex 50.4">
+
+                <button type="button" onclick="calcular()">Calcular IMC</button>
+            </form>
+            <p id="resultado"></p>
+            <p id="classificacao"></p>
+            <p id="recomendacao"></p>
+        </section>
+        <table id="tabela">
+            <tr>
+                <th>IMC</th>
+                <th>Classificação</th>
+                <th>Grau de obesidade</th>
+            </tr>
+            <tr id="tr1">
+                <td>Menor que 18,5</td>
+                <td>Magreza</td>
+                <td>0</td>
+            </tr>
+            <tr id="tr2">
+                <td>Entre 18,5 e 24,9</td>
+                <td>Normal</td>
+                <td>0</td>
+            </tr>
+            <tr id="tr3">
+                <td>Entre 25,0 e 29,9</td>
+                <td>Sobrepeso</td>
+                <td>I</td>
+            </tr>
+            <tr id="tr4">
+                <td>Entre 30,0 e 39,9</td>
+                <td>Obesidade</td>
+                <td>II</td>
+            </tr>
+            <tr id="tr5">
+                <td>Maior que 40,0</td>
+                <td>Obesidade Grave</td>
+                <td>III</td>
+            </tr>
+        </table>
+    </main>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
