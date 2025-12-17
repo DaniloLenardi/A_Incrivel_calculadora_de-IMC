@@ -76,7 +76,7 @@ Este projeto foi desenvolvido com fins **educacionais**, servindo como prática 
 ## 🔗 Acesse o sistema funcionando
 
 👉 **Link do projeto online:**  
-🔗 
+🔗  https://danilolenardi.github.io/A_Incrivel_calculadora_de-IMC/
 
 *(Substitua pelo link do GitHub Pages, Vercel ou outra hospedagem)*
 
